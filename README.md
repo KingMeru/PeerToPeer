@@ -1,4 +1,4 @@
-# COMP 3203: Peer-to-Peer File Distribution
+# Peer-to-Peer File Distribution
 ## AUTHOR: OLU OGUNMERU
 
 
