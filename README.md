@@ -1,6 +1,6 @@
 # COMP 3203: Peer-to-Peer File Distribution
 ## AUTHOR: OLU OGUNMERU
-## STUDENT NUMBER: 101229829
+
 
 ## Description
 
